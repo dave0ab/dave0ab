@@ -5,7 +5,15 @@
   </picture>
 </a>
 
-I build business platforms from the database to the screen: Angular, React and Next.js in the browser, Java Spring Boot and Node.js (NestJS) behind it, PostgreSQL underneath. I have about three years of experience and live in Addis Ababa, Ethiopia (UTC+3).
+<img src="assets/dawit.webp" alt="Portrait of Dawit Gebrehiwot" width="180" align="right">
+
+I build business platforms from the database to the screen: Angular, React and Next.js in the browser, Java Spring Boot and Node.js (NestJS) behind it, PostgreSQL underneath.
+
+- **Now:** leading development of TalentGate and building for freelance clients
+- **Experience:** about 3 years, two of them at a bank
+- **Looking for:** full-stack, backend, frontend or integration roles
+- **Based in:** Addis Ababa, Ethiopia (UTC+3)
+- **Languages:** English and Amharic, both fluent
 
 **[Portfolio](https://dave0ab.github.io/Dawit-portfolio/)** · **[Resume (PDF)](https://dave0ab.github.io/Dawit-portfolio/images/resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/dawit-gebrehiwot/)** · **[dave0ab@gmail.com](mailto:dave0ab@gmail.com)**
 
@@ -21,6 +29,18 @@ I build business platforms from the database to the screen: Angular, React and N
 
 The code for these projects is private. The [portfolio](https://dave0ab.github.io/Dawit-portfolio/#work) explains the problem and what I built in each one.
 
+<a href="https://talentgate.et"><img src="assets/talentgate-home.webp" alt="TalentGate home page. The headline reads: Stop reading résumés. Start meeting the right people." width="100%"></a>
+
+*The public home page of TalentGate.*
+
+### Problems I have solved
+
+- **AI that reads documents:** licence dates are taken from uploaded files and turned into expiry reminders.
+- **Keeping data apart:** one database per clinic behind a single sign-on, with two-factor codes, role-based access and audit logs.
+- **Bookings past midnight:** opening-hours and floor-plan rules for restaurants that close late, with regression tests.
+- **Fast reads that survive a cache failure:** Redis caching with a fallback to PostgreSQL.
+- **Messages in one place:** email and WhatsApp Business inside each client's record.
+
 ## Tools I use
 
 - **Frontend:** Angular, TypeScript, RxJS, React, Next.js, Tailwind CSS
@@ -31,6 +51,12 @@ The code for these projects is private. The [portfolio](https://dave0ab.github.i
 
 ## Background
 
-Before freelancing full time I worked at Zemen Bank, first in information support and then in ATM service, where I also built internal tools for transaction monitoring and data validation. I have a Bachelor's degree in Computer Science from Woldia University.
+| When | Role |
+|---|---|
+| Oct 2026 to present | Lead Developer, TalentGate (my own startup) |
+| 2024 to present | Freelance full-stack developer, including 20 completed contracts on [Upwork](https://www.upwork.com/freelancers/dave0ab) |
+| Jul 2024 to Feb 2026 | Officer, ATM Service, Zemen Bank. Also built internal tools for transaction monitoring and data validation |
+| Feb to Jun 2024 | Officer II, Information Support Service, Zemen Bank |
+| 2019 to 2023 | Bachelor's degree, Computer Science, Woldia University |
 
 **Hiring?** Email is the quickest way to reach me: [dave0ab@gmail.com](mailto:dave0ab@gmail.com)
