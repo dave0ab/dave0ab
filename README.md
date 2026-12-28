@@ -10,7 +10,7 @@
 I build business platforms from the database to the screen: Angular, React and Next.js in the browser, Java Spring Boot and Node.js (NestJS) behind it, PostgreSQL underneath.
 
 - **Now:** leading development of TalentGate and building for freelance clients
-- **Experience:** about 3 years, two of them at a bank
+- **Experience:** about 5 years of programming, including about 3 years of professional work, two of them at a bank
 - **Looking for:** full-stack, backend, frontend or integration roles
 - **Based in:** Addis Ababa, Ethiopia (UTC+3)
 - **Languages:** English and Amharic, both fluent
